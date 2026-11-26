@@ -1,19 +1,15 @@
-In your ```system.config.js```
-
-Append to ```map```
+Historical SystemJS notes from [VadimDez/ng2-pdf-viewer](https://github.com/VadimDez/ng2-pdf-viewer). Angular 22 applications do not use this setup. The maintained package name is `@solidexpert/ngx-pdf-viewer`.
 
 ```js
 var map = {
-    'ng2-pdf-viewer': 'node_modules/ng2-pdf-viewer/bundles',
+    '@solidexpert/ngx-pdf-viewer': 'node_modules/@solidexpert/ngx-pdf-viewer/bundles',
     'pdfjs-dist': 'node_modules/pdfjs-dist'
 }
 ```
 
-and then add to ```packages```
-
 ```js
 var packages = {
-    'ng2-pdf-viewer': { defaultExtension: 'js', format: 'cjs' },
+    '@solidexpert/ngx-pdf-viewer': { defaultExtension: 'js', format: 'cjs' },
     'pdfjs-dist': { defaultExtension: 'js' }
 }
 ```

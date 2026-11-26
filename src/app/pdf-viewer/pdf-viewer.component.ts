@@ -13,7 +13,8 @@ import {
   OnDestroy,
   ViewChild,
   AfterViewChecked,
-  NgZone
+  NgZone,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import { from, fromEvent, Subject } from 'rxjs';
 import { debounceTime, filter, takeUntil } from 'rxjs/operators';
@@ -61,13 +62,15 @@ export enum RenderTextMode {
 }
 
 @Component({
-  selector: 'pdf-viewer',
-  template: `
+    selector: 'pdf-viewer',
+    template: `
     <div #pdfViewerContainer class="ng2-pdf-viewer-container">
       <div class="pdfViewer"></div>
     </div>
   `,
-  styleUrls: ['./pdf-viewer.component.scss']
+    styleUrls: ['./pdf-viewer.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
+    standalone: false
 })
 export class PdfViewerComponent
   implements OnChanges, OnInit, OnDestroy, AfterViewChecked {

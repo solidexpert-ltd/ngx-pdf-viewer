@@ -1,20 +1,18 @@
-<h1 align="center">Angular PDF Viewer</h1>
+<h1 align="center">@solidexpert/ngx-pdf-viewer</h1>
 <p align="center">
-  <a href="https://www.npmjs.com/package/ng2-pdf-viewer">
-    <img src="https://img.shields.io/npm/dm/ng2-pdf-viewer.svg?style=flat" alt="downloads">
+  <a href="https://www.npmjs.com/package/@solidexpert/ngx-pdf-viewer">
+    <img src="https://img.shields.io/npm/v/@solidexpert/ngx-pdf-viewer.svg?style=flat" alt="npm version">
   </a>
-  <a href="https://badge.fury.io/js/ng2-pdf-viewer">
-    <img src="https://badge.fury.io/js/ng2-pdf-viewer.svg" alt="npm version">
-  </a>
-  <a href="https://gitter.im/ngx-pdf-viewer/Lobby" title="Gitter">
-    <img src="https://img.shields.io/gitter/room/nwjs/nw.js.svg" alt="Gitter"/>
-  </a>
-  <a href="https://www.paypal.me/vadimdez" title="Donate to this project using Paypal">
-    <img src="https://img.shields.io/badge/paypal-donate-yellow.svg" alt="PayPal donate button" />
+  <a href="https://github.com/VadimDez/ng2-pdf-viewer">
+    <img src="https://img.shields.io/badge/fork-VadimDez%2Fng2--pdf--viewer-blue.svg" alt="Fork of VadimDez/ng2-pdf-viewer">
   </a>
 </p>
 
-> PDF Viewer Component for Angular 5+
+> PDF viewer component for Angular 22. Maintained by [solidexpert-ltd](https://github.com/solidexpert-ltd).
+
+This package is a maintained fork of [VadimDez/ng2-pdf-viewer](https://github.com/VadimDez/ng2-pdf-viewer) by Vadym Yatsyuk. The original MIT copyright is unchanged. The npm name is `@solidexpert/ngx-pdf-viewer`, not `ng2-pdf-viewer`.
+
+The viewer uses the public [PDF.js](https://github.com/mozilla/pdf.js) API from `pdfjs-dist` **4.8.69** (`getDocument`, `GlobalWorkerOptions`, `VerbosityLevel`, and `pdfjs-dist/web/pdf_viewer`). That is the version this fork builds with Angular 22.3.0.
 
 ### Demo page
 
@@ -40,25 +38,17 @@
 
 ## Install
 
-### Angular >= 12
-```
-npm install ng2-pdf-viewer
-```
-> Partial Ivy compilated library bundles.
+Angular 22:
 
-### Angular >= 4
 ```
-npm install ng2-pdf-viewer@^7.0.0
+npm install @solidexpert/ngx-pdf-viewer
 ```
 
-### Angular < 4
-```
-npm install ng2-pdf-viewer@~3.0.8
-```
+Peers: `@angular/core` and `@angular/common` `^22`, `rxjs` `^7.8.2`.
+
+Older Angular apps should stay on the original [`ng2-pdf-viewer`](https://github.com/VadimDez/ng2-pdf-viewer) releases.
 
 ## Usage
-
-*In case you're using ```systemjs``` see configuration [here](https://github.com/VadimDez/ng2-pdf-viewer/blob/master/SYSTEMJS.md).*
 
 Add ```PdfViewerModule``` to your module's ```imports```
 
@@ -67,7 +57,7 @@ import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { AppComponent } from './app/app.component';
 
-import { PdfViewerModule } from 'ng2-pdf-viewer';
+import { PdfViewerModule } from '@solidexpert/ngx-pdf-viewer';
 
 @NgModule({
   imports: [BrowserModule, PdfViewerModule],
