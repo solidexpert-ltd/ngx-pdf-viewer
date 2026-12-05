@@ -1,7 +1,7 @@
 {
   "name": "@solidexpert/ngx-pdf-viewer",
   "version": "22.0.0",
-  "description": "Angular PDF viewer component. Maintained by solidexpert-ltd. Fork of VadimDez/ng2-pdf-viewer.",
+  "description": "Angular 22 PDF viewer component built on PDF.js with pagination, text selection, zoom, and search.",
   "license": "MIT",
   "scripts": {
     "ng": "ng",
@@ -36,7 +36,7 @@
   "bugs": {
     "url": "https://github.com/solidexpert-ltd/ngx-pdf-viewer/issues"
   },
-  "homepage": "https://github.com/solidexpert-ltd/ngx-pdf-viewer#readme",
+  "homepage": "https://docs.solid.expert/library/ngx-pdf-viewer",
   "engines": {
     "node": "^22.22.3 || ^24.15.0 || >=26"
   },
